@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CIDM4390Final")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6bd45035af139243af1cc0dfd570650a2ce20ec4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e41b6e4dd72de43cd4b3e3873b300955d0777b69")]
 [assembly: System.Reflection.AssemblyProductAttribute("CIDM4390Final")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CIDM4390Final")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
